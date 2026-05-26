@@ -1,0 +1,6 @@
+{
+  "name": "Author Portfolio",
+  "description": "A premium, futuristic 3D portfolio website featuring a liquid glassmorphism aesthetic and an interactive 3D book hero section.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
